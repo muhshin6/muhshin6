@@ -2,7 +2,7 @@
 
 ## 👨‍💻 About Me
 
-Junior Frontend Developer | MERN Stack Developer
+Junior Frontend Developer(MERN Stack)
 
 ## 📄 My Resume
 
