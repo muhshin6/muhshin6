@@ -1,6 +1,4 @@
-## Hi there 👋
-
-## 👨‍💻 About Me
+## Hi there! I'm Muhshin Reza
 
 Frontend Developer(MERN Stack)
 
